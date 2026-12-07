@@ -274,8 +274,15 @@ function ProductList({ onHomeClick }) {
             </div>
             {!showCart ? (
                 <div className="product-grid">
-
-
+                    {plantsArray.map((item, index) => (
+                        <div key={index}>
+                            <div className='image'>
+                                <img src={item.img} alt={item.name}/>
+                            </div>
+                            <div>{item.name}</div>
+                            <div>${item.cost}</div>
+                        </div>
+                    ))}
                 </div>
             ) : (
                 <CartItem onContinueShopping={handleContinueShopping} />
