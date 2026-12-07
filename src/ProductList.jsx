@@ -300,7 +300,7 @@ function ProductList({ onHomeClick }) {
                     {plantsArray.map((product, productIndex) => (
                         <div key={productIndex}>
                             <h1>
-                                <div>{product.category}</div>
+                                <div className="product-title">{product.category}</div>
                             </h1>
                             <div className='product-list'>
                                 {product.plants.map((plant, plantIndex) => (
