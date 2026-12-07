@@ -1,1 +1,2 @@
-# coding-project-template
+Repo: e-plantShopping
+Name: Paradise Nursery
